@@ -1,0 +1,4 @@
+DEP001|Cardiology|Cardiovascular Care|Heart and circulatory treatment|Active
+DEP002|Neurology|Neurological Care|Brain and nervous system care|Active
+DEP003|Orthopaedics|Bone and Joint Care|Musculoskeletal treatment|Active
+DEP004|Dermatology|Skin Care|Skin-related treatments|Inactive

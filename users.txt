@@ -1,0 +1,5 @@
+P001|patient123|Alex Tan|Male|2000-05-15|0123456789|alex.tan@example.com|12 Jalan Melati Kuala Lumpur|O+|None|None|AIA|INS001|Jamie Tan|0123456790
+D001|doctor123|Samantha Lee|Female|1985-08-20|0123456791|samantha.lee@example.com|25 Jalan Kenanga Petaling Jaya|General Medicine|LIC001|MBBS|DEP001|10|80.00|true
+M001|manager123|Barry Allen|Male|1980-03-10|0123456792|barry.allen@example.com|8 Jalan Anggerik Subang Jaya|M001|DEP001|General Medicine|MBBS|15|General Medicine
+A001|admin123|Jason Wong|Male|1995-07-12|0123456793|jason.wong@example.com|16 Jalan Mawar Puchong|ST001|Administration|Administrator|Full-time|2022-01-10|3500.00
+P002|1234|Added patient updated|Male|2022-11-11|1234|1234@mail.com|1234street|A|None|None|AIA|1234|1234|12345

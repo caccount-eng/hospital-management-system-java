@@ -1,0 +1,13 @@
+build/
+dist/
+*.class
+nbproject/private/
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+bin/
+.classpath
+.project
+.settings/
+.vscode/

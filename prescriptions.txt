@@ -1,0 +1,1 @@
+PR001|MR001|P001|D001|Demo Medicine|Demo dosage|Sample record for software testing only.

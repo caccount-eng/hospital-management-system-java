@@ -1,0 +1,5 @@
+AIA|Accepted
+Prudential|Accepted
+Allianz|Not Accepted
+Great Eastern|Accepted
+Test Provider|Accepted

@@ -1,0 +1,7 @@
+CR001|Consultation Room 1|Block A Level 1|10|2|true|D0001|General Consultation|Blood Pressure Monitor|2026-07-01
+W001|General Ward|Block B Level 2|30|18|true|General|30|Normal|18|2026-07-05
+L001|Main Laboratory|Block C Level 1|15|8|true|Pathology|12|T0001|Good|2026-07-03
+IR001|X-Ray Room|Block D Level 1|8|3|true|X-Ray|Siemens X200|R0001|Good|2026-07-02
+CR002|Consultation Room 2|Block B Level 2|10|3|true|Unassigned|General|None|01-01-2026
+IR002|PET-Scan Room|Blcok E Level 2|10|3|true|General|Model X|Unassigned|Good|01-01-2026
+CR003|Consultation Room 3|Block C Level 3|12|3|false|Unassigned|General|None|01-01-2026
