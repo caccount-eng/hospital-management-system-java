@@ -37,4 +37,9 @@ All the people and records in the text files are fake demo data.
 
 ## Credits
 
-Group project at Asia Pacific University (APU). Medical Manager module by me. Other modules by my groupmates.
+Group project at Asia Pacific University (APU). Each member built one role:
+
+- Administrative Staff: Chin Sie Yang
+- Medical Manager: Clive Eng Yi Xun
+- Doctor: Ye Jia Hao
+- Patient: Choo Pin Khai
